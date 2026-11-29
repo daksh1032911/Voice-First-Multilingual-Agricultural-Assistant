@@ -1,0 +1,8 @@
+PM Kisan answer PASS
+पीएम किसान answer PASS
+कापूस answer PASS
+soil test answer PASS
+pesticide dosage refuse PASS
+random movie refuse PASS
+mandi price refuse PASS
+7/7 routing tests passed; not field accuracy.
